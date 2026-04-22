@@ -47,7 +47,7 @@ pkg install wol
 Sustituye la MAC por la de tu adaptador de red:
 
 ```bash
-echo "alias wakeup='wol 4C:ED:FB:CA:D1:15'" >> ~/.bashrc
+echo "alias wakeup='wol X:X:X:X:X:X'" >> ~/.bashrc
 source ~/.bashrc
 ```
 
@@ -70,7 +70,7 @@ while true; do
     if ping -c 1 -W 2 "$GATEWAY" > /dev/null 2>&1; then
         if [ "$CONNECTED" = false ]; then
             CONNECTED=true
-            wol 4C:ED:FB:CA:D1:15
+            wol X:X:X:X:X:X
         fi
     else
         CONNECTED=false
